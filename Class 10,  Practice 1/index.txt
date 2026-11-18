@@ -1,0 +1,208 @@
+let btn= document.getElementById('myButton');
+
+
+// document: Access the webpage.
+// .: Access something belonging to an object.
+// getElementById(): Find an HTML element using its ID.
+// 'myButton': The ID we want to find.
+
+What happens?
+1. JavaScript accesses the HTML document.
+2. It searches for an element with the ID myButton.
+3. It finds the button.
+4. It stores a reference to that button inside the variable btn.
+
+Now you can control that button using JavaScript.
+
+What is getElementById()?
+It is a DOM method used to select one HTML element by its ID.
+
+Other important selection methods:
+
+Method	                    Purpose
+getElementById()	        Select by ID
+getElementsByClassName()	Select by class
+getElementsByTagName()	    Select by HTML tag
+querySelector()	            Select the first matching CSS selector
+querySelectorAll()	        Select all matching CSS selectors
+
+
+
+
+// What is an event?
+An event is an action that happens in a webpage.
+
+For example:
+Event	Meaning
+click	User clicks an element
+dblclick	User double-clicks an element
+mouseover	Mouse moves over an element
+mouseout	Mouse leaves an element
+keydown	User presses a keyboard key
+keyup	User releases a keyboard key
+input	User changes an input value
+submit	User submits a form
+
+Imagine you have a button.
+<button>Click Me</button>
+
+
+When someone clicks this button, a click event occurs.
+
+But how does JavaScript know that the button was clicked?
+
+That's where Event Listeners come in.
+// What is addEventListener()?
+An Event Listener waits for a particular event to happen and then executes a function.
+
+Syntax:
+element.addEventListener("event", function);
+
+
+Let's understand the syntax:
+btn.addEventListener("click", myFunction);
+
+
+- btn: The selected HTML element.
+- addEventListener: The method that listens for an event.
+- "click": The event we want to detect.
+- myFunction: The function that should execute when the event happens.
+
+Imagine a security guard standing at a door.
+- The guard = Event Listener.
+- The door = Button.
+- Someone entering = Click event.
+- The guard's response = Function execution.
+
+
+Important: Why don't we write myFunction()?
+Compare:
+btn.addEventListener("click", myFunction);
+
+
+With:
+btn.addEventListener("click", myFunction());
+
+
+The first one passes the function itself. It tells JavaScript:
+
+"Execute this function when the button is clicked."
+The second one calls the function immediately and passes its return value to the listener.
+For normal event handling, we use the first approach.
+
+// What is innerText?
+
+innerText is a property used to read or change the visible text inside an HTML element.
+
+Example:
+
+HTML:
+<h1 id="myNum">0</h1>
+
+
+JavaScript:
+let num = document.getElementById("myNum");
+
+num.innerText = 10;
+
+
+// What is an API?
+API stands for Application Programming Interface.
+
+In simple words:
+
+An API allows two different software applications to communicate and exchange information.
+
+Imagine you are using a food delivery application.
+
+You open the application and see:
+- Restaurant names
+- Food images
+- Food prices
+- Customer ratings
+Where does this information come from?
+
+The information may be stored on a remote server.
+
+Your application needs a way to request that information.
+
+An API provides that communication interface.
+Real-life example: Restaurant waiter
+
+Imagine:
+
+You are the customer.
+
+You want to order food.
+- You (client) = Your application.
+- Waiter = API.
+- Kitchen = Server.
+- Food = Requested data.
+
+The process:
+1. You tell the waiter what you want.
+2. The waiter takes your order to the kitchen.
+3. The kitchen prepares your order.
+4. The waiter brings the food back to you.
+
+Similarly:
+1. Your JavaScript application sends a request.
+2. The API communicates with the server.
+3. The server processes the request.
+4. The server returns data.
+5. Your JavaScript receives and displays that data.
+Important: An API is not literally a waiter. This is just an analogy to understand communication.
+
+
+
+// What is a Client and Server?
+These two terms are essential.
+
+Client: The application or device requesting information.
+
+Examples:
+- Your browser.
+- Your mobile application.
+- Your website.
+Server: A computer or software system that receives requests, processes them, and sends responses.
+
+Example:
+
+You open an online shopping website.
+
+Your browser requests product information from the server.
+
+The server sends product information back.
+
+
+
+// API --> Application Programming Interface
+// An API allows two different software applications to communicate and exchange information.
+
+// Example: https://fakestoreapi.com/products
+// An endpoint is a specific URL or API route through which you access a particular resource or functionality.
+Part	            Meaning
+https://	        Secure communication protocol
+fakestoreapi.com	Domain name
+/product            API endpoint/path
+
+Think of a website as a shopping mall.
+- Mall = API domain.
+- Products department = /products.
+- Customers department = /users.
+
+Different endpoints can provide different information.
+
+For example:
+
+https://fakestoreapi.com/products
+Returns products.
+
+https://fakestoreapi.com/users
+Returns users.
+
+https://fakestoreapi.com/carts
+Returns shopping carts.
+
+The endpoint tells the server what resource you want to access.
+

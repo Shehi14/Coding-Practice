@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin:0;
+}
+
+#box1{
+    background-color:beige;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width:80%;
+    margin:auto;
+    gap: 14px;
+}
+
+.card{
+width: 300px;
+height:350x;
+border: 1px solid orange;
+border-radius: 10px;
+text-align:  center;
+}
+
+.pic{
+    justify-content: center;
+    width:95%;
+    height:50%;
+    align-items:center;
+}
+
+h1,h2,p{
+    padding-left: 10px;
+}
+
+.button{
+    background-color: rgb(148, 107, 40);
+    color:white;
+    padding: 10px;
+
+    position:relative;
+    left: 30%;
+
+    border:none;
+    border-radius: 7px;
+}
+
+button:hover{
+    background-color:bisque;
+    color:black;
+}
