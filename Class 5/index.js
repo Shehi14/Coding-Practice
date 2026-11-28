@@ -34,19 +34,19 @@ for (var i=1; i<=20; i++)
 {console .log(`10 x ${i}= ${10*i}`)}
 
 let studentNames= ["rishayl", "is", "super", "intelligent", "mahan", "bossy"] 
-console.log(studentNames)
+console.log(studentNames);
 
 let nums=[5,8,3,53,3,7,8,4]
-console.log(nums)
+console.log(nums); 
 
 let isPresent=[true, false]
-console.log(isPresent)
+console.log(isPresent);
 
 let details=[3, "fatima", true]
-console.log(details)
+console.log(details);
 
 // index: position starts from 0
-console.log(studentNames[0])
+console.log(studentNames[0]);
 
 for (var i=1; i<=10; i++)
     {console.log(`10 x ${i} = ${10*i}`);}

@@ -16,14 +16,14 @@ alert(isStudent)
 
 var cart;
 cart=1
-console.log(cart)
+console.log(cart);
 
 cart=12
-console.log(cart)
+console.log(cart);
 
 var num=14
 // num=18  it js works line by line so num will apeear 18 not 14
-console.log(num)
+console.log(num);
 
 let num=18
 num=19 

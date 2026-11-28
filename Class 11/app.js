@@ -7,7 +7,7 @@ const dataCall= async ()=>{
 
   let response =await fetch('https://fakestoreapi.com/products');
   let myData= await response.json()
-  console.log(myData)
+  console.log(myData);
   myData.forEach((e,i) => {
   console.log(e);
 

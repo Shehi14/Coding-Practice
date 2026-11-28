@@ -9,12 +9,12 @@ let student1={
 // Two common methods to access object properties(identifier)
 
 //1. Dot notation method:
-console.log(student1.name)
-console.log(student1.class)
+console.log(student1.name);
+console.log(student1.class);
 
 //2. Bracket notation:
-console.log(student1["name"])
-console.log(student1["rollNo"])
+console.log(student1["name"]);
+console.log(student1["rollNo"]);
 
 // "Go inside the object named obj and retrieve the value of its rollNo property."
 // It doesn't change anything. It simply accesses the value.
@@ -28,7 +28,7 @@ console.log(student1["rollNo"])
 
 // DOM allows JavaScript to access, change, add, and remove HTML elements.
 
-console.log(document) 
+console.log(document);
 //document is a built-in object provided by the browser.
 // It represents the currently loaded HTML document.
 // You don't need to create it yourself.

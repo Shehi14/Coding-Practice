@@ -49,7 +49,7 @@ console.log("7"===7); /* Data type matters in strict equality */
 // // || -> or operator (one condition allowed)
 
 console.log(5==5 && "rose"=="rose");
-console.log(7==="7" || 82<83)
+console.log(7==="7" || 82<83);
 
 // Condition
 // Syntax
@@ -80,7 +80,7 @@ console.log(count);
 
 // loop
 for(var i=5; i<=50; i++)
-    {console.log(i)}
+    {console.log(i);}
 
 
 

@@ -10,7 +10,7 @@ let newFruitslist= fruits.slice(0,4)
 
 
 function add(a,b){
-    console.log(a*b)
+    console.log(a*b);
 }
 add(24,8)
 
@@ -114,10 +114,10 @@ let student3={
 
 let stuData=[student1, student2, student3]
 console.log(stuData);
-console.log(stuData[0].name, stuData[1].name, stuData[2].name,)
+console.log(stuData[0].name, stuData[1].name, stuData[2].name);
 
 for(var i=0; i<stuData.length; i++){
-    console.log(stuData[i].name)
+    console.log(stuData[i].name);
 }
 
 //Es6 --> Ecma script
